@@ -1,6 +1,6 @@
 Günümüzde Android tabanlı mobil uygulamalar, çeşitli günlük ihtiyaçlarımızı kolaylaştırmada bize yardımcı olurlar. Bu uygulamalar genelde mobil cihazlar, tabletler ya da akıllı televizyonlar üzerinde çalışırlar.
 
-**Projenin Amacı	**
+*Projenin Amacı*
 
 Projemizin amacı, araçların belirli dönemlerde yapılması gereken zorunlu bakım tarihlerinin unutulmasını engellemek ve onları zamanından önce kullanıcılara hatırlatmak. Bu tür bakım işlemleri genelde atlanır veya araç herhangi bir sorun çıkarana kadar göz ardı edilir. 
 Bu tür tarihlerin periyodik olarak tekrarlanması hatırlamayı zorlaştıran etkenlerden biri olarak sayılabilir.
