@@ -8,7 +8,7 @@ _Tasarım aşamasında_
 
 _Uygulama aşamasında_
 
-* Android SDK (Min 19-Target 25)
+* Android SDK
 * Firebase Authentication
 * Firebase RealTime Database
 * Firebase Cloud Messagging(Cloud Notification)
